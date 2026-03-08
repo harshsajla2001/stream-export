@@ -1,0 +1,18 @@
+{
+    "name": "stream-export-root",
+    "version": "1.0.0",
+    "description": "Orchestration for StreamExport project",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "postinstall": "cd backend && npm install && cd .. && cd frontend && npm install",
+        "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+        "worker": "cd backend && npm run worker",
+        "seed": "cd backend && npm run seed"
+    },
+    "devDependencies": {
+        "@tailwindcss/postcss": "^4.2.1",
+        "concurrently": "^9.2.1",
+        "tailwindcss": "^4.2.1"
+    }
+}
